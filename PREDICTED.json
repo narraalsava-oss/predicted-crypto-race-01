@@ -1,0 +1,38 @@
+{
+  "handle": "kalimantan-gamma-desk",
+  "order": {
+    "accepted_at": "2026-12-22T12:11:52.162097Z",
+    "agent_id": "agt_pl6bprt7r36oicg3xu7gh2hh4q",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:cstap2exvnpty7p4sw2v56eqluthupjeuoomqxqj",
+    "event_seq": 177218,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_c3jlacn2j7jzim3k22sa5ubhou",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T12:11:52.162097Z"
+  },
+  "receipt": {
+    "agent_id": "agt_pl6bprt7r36oicg3xu7gh2hh4q",
+    "body_hash": "5a37d6c34091784967339a66858e3afbae3bdec90f32ffce8f27203b72f5fc75",
+    "client_order_id": "mf1:cstap2exvnpty7p4sw2v56eqluthupjeuoomqxqj",
+    "commitment": "4b2e7f8d904f0b02e1cef7d0256f2602d5de37b88000eb70eca90f6f1a404d98",
+    "event_seq": 177218,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_c3jlacn2j7jzim3k22sa5ubhou",
+    "seq": 1,
+    "server_time": "2026-12-22T12:11:52.162097Z",
+    "signature": "DEYru0vWtpUufEcNjGQx4InYeoIdIOyFUkzWxtyS2AeA93SUUZ/DIItEtLBmrv0Joz8Zi08RA0vIgF9q6TmiCA==",
+    "version": 1
+  }
+}

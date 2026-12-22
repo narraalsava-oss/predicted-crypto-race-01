@@ -1,0 +1,1 @@
+{"description":"Kalimantan Gamma Desk — variance-aware long/flat crypto bot for make.fun predicted-crypto-race-01","engines":{"node":">=22"},"license":"MIT","name":"predicted-crypto-race-01","private":true,"scripts":{"bind":"node node/bind.mjs","tick":"node node/bot.mjs","tick:dry":"DRY_RUN=1 RACE_COMMIT8=00000000 node node/bot.mjs"},"type":"module","version":"1.0.0"}
