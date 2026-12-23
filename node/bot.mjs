@@ -57,6 +57,10 @@ async function momentum(symbol) {
   if (!res.ok) throw new Error(`Coinbase HTTP ${res.status} ${symbol}`);
   const candles = (await res.json()).slice().sort((a, b) => a[0] - b[0]);
   const closes = candles.map((c) => Number(c[4])).filter((n) => n > 0);
+  // Fail closed on short/empty candle history: ret(6h) needs >=7 closes, and
+  // an undefined price would turn held/slice into NaN (NaN < MIN_SLICE is
+  // false, so a "NaN" notional order could otherwise slip through).
+  if (closes.length < 7) throw new Error(`insufficient candles ${symbol}: ${closes.length}`);
   const last = closes[closes.length - 1];
   const ret = (hours) => {
     const ref = closes[closes.length - 1 - hours];
